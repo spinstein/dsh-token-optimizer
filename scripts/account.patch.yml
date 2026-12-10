@@ -1,0 +1,7 @@
+# 让 headless 复用 Web GUI 已登录的 deepseek-account 凭证做受控 A/B 测试。
+- id: agent-default-model
+  name: '@deepseek-ai/dsh-agent-default-model'
+  config:
+    provider: deepseek-account
+    model: deepseek-flash
+    reasoningEffort: high

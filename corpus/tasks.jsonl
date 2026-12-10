@@ -1,0 +1,8 @@
+{"id":"t01","kind":"read","prompt":"读取当前工作区的 README.md，用三句话总结它讲什么。","expect":"总结包含项目名与用途"}
+{"id":"t02","kind":"search","prompt":"在工作区里搜索所有 .md 文件，列出文件名和各自第一行。","expect":"列出文件名"}
+{"id":"t03","kind":"multiturn","prompt":"先列出工作区顶层目录，再逐个说明每个目录可能的用途，最后给出整体判断。","expect":"至少三轮工具调用"}
+{"id":"t04","kind":"cjk-long","prompt":"用中文详细解释上下文压缩与前缀缓存的关系，不少于 500 字，分点论述。","expect":"中文长文本输出"}
+{"id":"t05","kind":"big-output","prompt":"把工作区里最大的文本文件完整内容原样输出一遍。","expect":"触发大输出外置"}
+{"id":"t06","kind":"read","prompt":"查找 package.json 并说明依赖和脚本配置。","expect":"说明 dependencies 与 scripts"}
+{"id":"t07","kind":"search","prompt":"搜索所有含 TODO 或 FIXME 的文件位置。","expect":"给出路径清单"}
+{"id":"t08","kind":"multiturn","prompt":"检查工作区结构，找出可能的配置文件，读取其中两个，对比它们的异同并给出建议。","expect":"多轮比较"}

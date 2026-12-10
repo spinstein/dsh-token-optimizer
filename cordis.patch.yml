@@ -1,0 +1,7 @@
+# Bundle patch for dsh-token-optimizer.
+# Applying this bundle inserts one plugin row into the profile composition.
+# Zero config: the plugin's own defaults are self-sufficient — no user toggle,
+# no edit to cordis.patch.yml required for the optimization to take effect.
+- insert:
+    - id: token-optimizer
+      name: dsh-token-optimizer
